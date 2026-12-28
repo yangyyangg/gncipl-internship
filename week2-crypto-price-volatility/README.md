@@ -9,6 +9,7 @@ One year of daily prices for Bitcoin, Ethereum, Solana and Dogecoin, used to loo
 
 - [Crypto_Price_Volatility.ipynb](Crypto_Price_Volatility.ipynb): the notebook, with outputs
 - [Crypto_Price_Volatility_Presentation.pdf](Crypto_Price_Volatility_Presentation.pdf): the presentation (10 slides)
+- [Crypto_Price_Volatility_Presentation.pptx](Crypto_Price_Volatility_Presentation.pptx): the same presentation as an editable PowerPoint file, with speaker notes
 - [crypto_data.csv](crypto_data.csv): copy of the downloaded data, used if the live download fails
 - [charts/](charts): charts from the notebook
 
